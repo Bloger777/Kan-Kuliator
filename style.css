@@ -1,0 +1,96 @@
+body{
+    background-color: #17062A;
+}
+
+.engkota{
+    width: 540px;
+    height: 708;
+    margin-left: 450px;
+    margin-top: 96px;
+}
+
+.kota{
+    justify-content: space-between;
+    display: flex;
+}
+
+.the{
+    margin-bottom: 10px;
+    margin-right: 20px;
+}
+
+.inp input{
+    font-size: 56px;
+    border-radius: 10px;
+    height: 128px;
+    width: 540px;
+    border: none;
+    background-color: #1E0936;
+}
+
+.inp input::placeholder{
+    padding-left: 320px;
+    font-weight: bold;
+    color: #FFE53D;
+}
+
+.kotaa{
+    border-radius: 10px;
+    background-color: #1E0936;
+    width: 540px;
+    height: 430px;
+}
+
+.buto{
+    font-weight: bold;
+    border: none;
+    background-color: #331C4D;
+    color: #FFE53D;
+    font-size: 40px;
+    border-radius: 10px;
+    height: 64px;
+    width: 101px;
+}
+
+.butoo{
+    font-weight: bold;
+    border: none;
+    background-color: #56077C;
+    color: #fff;
+    font-size: 28px;
+    border-radius: 10px;
+    height: 64px;
+    width: 101px;
+}
+
+.bir{
+    display: flex;
+    justify-content: space-around;
+}
+
+.doll{
+    font-weight: bold;
+    color: #fff;
+    font-size: 28px;
+    border: none;
+    border-radius: 10px;
+    background-color: #56077C;
+    width: 227px;
+    height: 64px;
+}
+
+.dolll{
+    font-weight: bold;
+    color: #000;
+    font-size: 28px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00DED0;
+    width: 227px;
+    height: 64px;
+}
+
+.lo{
+    display: flex;
+    justify-content: space-around;
+}
